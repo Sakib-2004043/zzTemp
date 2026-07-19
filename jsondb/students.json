@@ -1,0 +1,50 @@
+[
+  {
+    "sid": "9909899",
+    "name": "Rahat Kabir",
+    "college": "Notre Dame College",
+    "hscBatch": "HSC 9999",
+    "subject": "Physics & Math",
+    "group": "Science",
+    "mobile": "01712345678",
+    "address": "Dhaka",
+    "createdAt": "2026-05-10T10:00:00.000Z",
+    "guardiansPhone": "01567896312"
+  },
+  {
+    "sid": "2701244",
+    "name": "Marjan Islam Rafi",
+    "college": "BN School And College",
+    "hscBatch": "HSC 2027",
+    "subject": "Physics & Chemistry",
+    "group": "Science",
+    "mobile": "01601879377",
+    "guardiansPhone": "01889187657",
+    "address": "RailVit",
+    "createdAt": "2026-07-18T10:19:19.985Z"
+  },
+  {
+    "sid": "2805154",
+    "name": "Sadia Islam",
+    "college": "BN School & College",
+    "hscBatch": "HCS 2028",
+    "subject": "Physics & ICT",
+    "group": "Science",
+    "mobile": "01319234550",
+    "guardiansPhone": "01789966117",
+    "address": "Hospital Gate, Chittagong",
+    "createdAt": "2026-07-19T15:32:27.333Z"
+  },
+  {
+    "sid": "2805145",
+    "name": "Rubi Akter",
+    "college": "BN School & College",
+    "hscBatch": "HSC 2028",
+    "subject": "Physics & ICT",
+    "group": "Science",
+    "mobile": "01717814638",
+    "guardiansPhone": "01956265663",
+    "address": "Akmol Ali Road, Chittagong",
+    "createdAt": "2026-07-19T15:44:09.015Z"
+  }
+]

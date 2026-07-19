@@ -1,0 +1,333 @@
+[
+  {
+    "aid": "D_1784152900001",
+    "studentSid": "9909899",
+    "date": "2026-07-15",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Circular Motion",
+    "hwMarks": 18,
+    "cwMarks": 15,
+    "comment": "Understood centrifugal forces and angular acceleration very well. Did well on the mini test."
+  },
+  {
+    "aid": "D_1784152900002",
+    "studentSid": "9909899",
+    "date": "2026-07-16",
+    "status": "Present",
+    "subjectTuitioned": "Math - Differentiation",
+    "hwMarks": 10,
+    "cwMarks": 9,
+    "comment": "Fully solved the exercise problems on derivative limits on his own."
+  },
+  {
+    "aid": "D_1784152900004",
+    "studentSid": "9909899",
+    "date": "2026-05-12",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Kinematics introduction",
+    "hwMarks": 15,
+    "cwMarks": 14,
+    "comment": "Introduced 1D kinematics equations. Rahat showed good response to acceleration and velocity vectors."
+  },
+  {
+    "aid": "D_1784152900005",
+    "studentSid": "9909899",
+    "date": "2026-05-14",
+    "status": "Present",
+    "subjectTuitioned": "Math - Trigonometry Basics",
+    "hwMarks": 12,
+    "cwMarks": 15,
+    "comment": "Reviewed standard compound angle formulas. Solved exercises of HSC board questions."
+  },
+  {
+    "aid": "D_1784152900006",
+    "studentSid": "9909899",
+    "date": "2026-05-17",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Equations of Motion",
+    "hwMarks": 16,
+    "cwMarks": 15,
+    "comment": "Derived Newton equations. Solved multiple calculus-based 1D motion problems."
+  },
+  {
+    "aid": "D_1784152900007",
+    "studentSid": "9909899",
+    "date": "2026-05-19",
+    "status": "Present",
+    "subjectTuitioned": "Math - Trigonometric Identities",
+    "hwMarks": 14,
+    "cwMarks": 13,
+    "comment": "Practiced transformation formulas. Did homework correction of previous assignment."
+  },
+  {
+    "aid": "D_1784152900008",
+    "studentSid": "9909899",
+    "date": "2026-05-21",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Projectile Motion formulas",
+    "hwMarks": 15,
+    "cwMarks": 17,
+    "comment": "Maximum height, range and time of flight derivations. Student grasped the concepts perfectly."
+  },
+  {
+    "aid": "D_1784152900009",
+    "studentSid": "9909899",
+    "date": "2026-05-24",
+    "status": "Present",
+    "subjectTuitioned": "Math - Derivative limits introduction",
+    "hwMarks": 17,
+    "cwMarks": 14,
+    "comment": "Explained limits, continuity and differentiability with graphical representations."
+  },
+  {
+    "aid": "D_1784152900010",
+    "studentSid": "9909899",
+    "date": "2026-05-26",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Newton's First and Second Laws",
+    "hwMarks": 18,
+    "cwMarks": 16,
+    "comment": "Discussed inertia, forces, and dynamic equilibrium. Introduced simple pulley problems."
+  },
+  {
+    "aid": "D_1784152900011",
+    "studentSid": "9909899",
+    "date": "2026-05-28",
+    "status": "Present",
+    "subjectTuitioned": "Math - Differentiation chain rule",
+    "hwMarks": 15,
+    "cwMarks": 15,
+    "comment": "Analyzed derivative of composite functions. Solved 15 textbook exercises."
+  },
+  {
+    "aid": "D_1784152900012",
+    "studentSid": "9909899",
+    "date": "2026-05-31",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Friction and Tension forces",
+    "hwMarks": 14,
+    "cwMarks": 15,
+    "comment": "Static vs kinetic friction coefficients. Derived equations for block on an inclined plane."
+  },
+  {
+    "aid": "D_1784152900013",
+    "studentSid": "9909899",
+    "date": "2026-06-02",
+    "status": "Present",
+    "subjectTuitioned": "Math - Implicit differentiation",
+    "hwMarks": 16,
+    "cwMarks": 14,
+    "comment": "Discussed implicit functions and parametric derivatives. Excellent step-by-step progress."
+  },
+  {
+    "aid": "D_1784152900014",
+    "studentSid": "9909899",
+    "date": "2026-06-04",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Circular Motion kinematics",
+    "hwMarks": 15,
+    "cwMarks": 16,
+    "comment": "Angular displacement, velocity, and tangential acceleration definitions and math practice."
+  },
+  {
+    "aid": "D_1784152900015",
+    "studentSid": "9909899",
+    "date": "2026-06-07",
+    "status": "Present",
+    "subjectTuitioned": "Math - Tangents and Normals",
+    "hwMarks": 17,
+    "cwMarks": 15,
+    "comment": "Calculated geometric interpretation of derivative at a specific point on curve."
+  },
+  {
+    "aid": "D_1784152900016",
+    "studentSid": "9909899",
+    "date": "2026-06-09",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Work, Energy and Power",
+    "hwMarks": 16,
+    "cwMarks": 17,
+    "comment": "Introduced work-energy theorem. Solved variable force integration work problems."
+  },
+  {
+    "aid": "D_1784152900017",
+    "studentSid": "9909899",
+    "date": "2026-06-11",
+    "status": "Present",
+    "subjectTuitioned": "Math - Integration introduction",
+    "hwMarks": 14,
+    "cwMarks": 15,
+    "comment": "Anti-derivatives as area under the curve. Memorized standard integration formulas."
+  },
+  {
+    "aid": "D_1784152900018",
+    "studentSid": "9909899",
+    "date": "2026-06-14",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Conservation of Mechanical Energy",
+    "hwMarks": 17,
+    "cwMarks": 18,
+    "comment": "Conservative vs non-conservative forces. Outstanding explanation of kinetic-potential conversion."
+  },
+  {
+    "aid": "D_1784152900019",
+    "studentSid": "9909899",
+    "date": "2026-06-16",
+    "status": "Present",
+    "subjectTuitioned": "Math - Indefinite integrals formulas",
+    "hwMarks": 15,
+    "cwMarks": 16,
+    "comment": "Substitution method in integration. Reviewed board questions for trigonometry substitution."
+  },
+  {
+    "aid": "D_1784152900020",
+    "studentSid": "9909899",
+    "date": "2026-06-18",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Elastic and Inelastic Collisions",
+    "hwMarks": 13,
+    "cwMarks": 14,
+    "comment": "Conservation of linear momentum. Solved 2D collision vector problems."
+  },
+  {
+    "aid": "D_1784152900021",
+    "studentSid": "9909899",
+    "date": "2026-06-21",
+    "status": "Present",
+    "subjectTuitioned": "Math - Definite integrals applications",
+    "hwMarks": 16,
+    "cwMarks": 17,
+    "comment": "Fundamental theorem of calculus. Evaluated definite limits and solved area problems."
+  },
+  {
+    "aid": "D_1784152900022",
+    "studentSid": "9909899",
+    "date": "2026-06-23",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Center of Mass and Torque",
+    "hwMarks": 15,
+    "cwMarks": 15,
+    "comment": "Calculated COM of discrete particles. Introduced rotational counterpart of force."
+  },
+  {
+    "aid": "D_1784152900023",
+    "studentSid": "9909899",
+    "date": "2026-06-25",
+    "status": "Present",
+    "subjectTuitioned": "Math - Integration by parts method",
+    "hwMarks": 14,
+    "cwMarks": 13,
+    "comment": "Using ILATE rule for u-v integration. Good participation and accuracy."
+  },
+  {
+    "aid": "D_1784152900024",
+    "studentSid": "9909899",
+    "date": "2026-06-28",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Rotational Inertia and angular momentum",
+    "hwMarks": 18,
+    "cwMarks": 16,
+    "comment": "Moment of inertia of standard shapes. Conservation of angular momentum with examples."
+  },
+  {
+    "aid": "D_1784152900025",
+    "studentSid": "9909899",
+    "date": "2026-06-30",
+    "status": "Present",
+    "subjectTuitioned": "Math - Differential Equations order and degree",
+    "hwMarks": 16,
+    "cwMarks": 15,
+    "comment": "Forming differential equations from curves. Verified degree definitions."
+  },
+  {
+    "aid": "D_1784152900026",
+    "studentSid": "9909899",
+    "date": "2026-07-02",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Gravitation and Kepler's Laws",
+    "hwMarks": 15,
+    "cwMarks": 15,
+    "comment": "Inverse square law and variation of acceleration due to gravity (g) with altitude and depth."
+  },
+  {
+    "aid": "D_1784152900027",
+    "studentSid": "9909899",
+    "date": "2026-07-05",
+    "status": "Present",
+    "subjectTuitioned": "Math - First order differential equations",
+    "hwMarks": 17,
+    "cwMarks": 16,
+    "comment": "Variable separable form and homogeneous equations. Very strong performance on class test."
+  },
+  {
+    "aid": "D_1784152900028",
+    "studentSid": "9909899",
+    "date": "2026-07-07",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Escape velocity and satellite motion",
+    "hwMarks": 15,
+    "cwMarks": 14,
+    "comment": "Orbital velocity and geostationary orbit derivation. Solved board level questions."
+  },
+  {
+    "aid": "D_1784152900029",
+    "studentSid": "9909899",
+    "date": "2026-07-09",
+    "status": "Present",
+    "subjectTuitioned": "Math - Vector addition and dot product",
+    "hwMarks": 16,
+    "cwMarks": 15,
+    "comment": "Introduced basic vectors, unit vectors, resolution, and dot product properties."
+  },
+  {
+    "aid": "D_1784152900030",
+    "studentSid": "9909899",
+    "date": "2026-07-10",
+    "status": "Absent",
+    "subjectTuitioned": null,
+    "hwMarks": null,
+    "cwMarks": null,
+    "comment": "Informed in advance. Student had a minor fever. Will compensate in the next class."
+  },
+  {
+    "aid": "D_1784152900031",
+    "studentSid": "9909899",
+    "date": "2026-07-12",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Simple Harmonic Motion basics",
+    "hwMarks": 17,
+    "cwMarks": 15,
+    "comment": "Differential equation of SHM, displacement, velocity and acceleration solutions."
+  },
+  {
+    "aid": "D_1784152900032",
+    "studentSid": "9909899",
+    "date": "2026-07-13",
+    "status": "Present",
+    "subjectTuitioned": "Math - Vector cross product and areas",
+    "hwMarks": 16,
+    "cwMarks": 14,
+    "comment": "Evaluated cross product using determinant. Solved area of triangle/parallelogram vector math."
+  },
+  {
+    "aid": "D_1784152900033",
+    "studentSid": "9909899",
+    "date": "2026-07-14",
+    "status": "Present",
+    "subjectTuitioned": "Physics - Wave Motion parameters",
+    "hwMarks": 15,
+    "cwMarks": 16,
+    "comment": "Transverse and longitudinal waves. Derived equations for progressive waves."
+  },
+  {
+    "aid": "D_MRQ8WHEJ9MXD",
+    "studentSid": "2701244",
+    "date": "2026-07-17",
+    "status": "Present",
+    "subjectTuitioned": "Physics-Thermodynamics",
+    "hwMarks": 8,
+    "cwMarks": 8,
+    "comment": "Satisfactory",
+    "createdAt": "2026-07-18T10:50:47.808Z"
+  }
+]

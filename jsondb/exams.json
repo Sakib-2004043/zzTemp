@@ -1,0 +1,74 @@
+[
+  {
+    "eid": "E_1",
+    "studentSid": "9909899",
+    "date": "2026-07-10",
+    "subjectAndTopic": "Physics - Mechanics",
+    "status": "Present",
+    "totalMarks": 50,
+    "obtainedMarks": 42,
+    "remarks": "Excellent",
+    "comment": "Great work in free-body diagrams!",
+    "createdAt": "2026-07-10T10:00:00.000Z"
+  },
+  {
+    "eid": "E_101_1",
+    "studentSid": "9909899",
+    "date": "2026-05-20",
+    "subjectAndTopic": "Math - Trigonometric Identities",
+    "status": "Present",
+    "totalMarks": 50,
+    "obtainedMarks": 45,
+    "remarks": "Excellent",
+    "comment": "Excellent grasp of compound angle formulas.",
+    "createdAt": "2026-05-20T10:00:00.000Z"
+  },
+  {
+    "eid": "E_101_2",
+    "studentSid": "9909899",
+    "date": "2026-06-05",
+    "subjectAndTopic": "Physics - Newton's Laws & Friction",
+    "status": "Present",
+    "totalMarks": 50,
+    "obtainedMarks": 38,
+    "remarks": "Good",
+    "comment": "Understood pulley and wedge problems well.",
+    "createdAt": "2026-06-05T10:00:00.000Z"
+  },
+  {
+    "eid": "E_101_3",
+    "studentSid": "9909899",
+    "date": "2026-06-25",
+    "subjectAndTopic": "Math - Integral Calculus Basics",
+    "status": "Present",
+    "totalMarks": 100,
+    "obtainedMarks": 88,
+    "remarks": "Excellent",
+    "comment": "Excellent accuracy with substitution methods.",
+    "createdAt": "2026-06-25T10:00:00.000Z"
+  },
+  {
+    "eid": "E_101_4",
+    "studentSid": "9909899",
+    "date": "2026-07-04",
+    "subjectAndTopic": "Physics - Work, Power & Energy",
+    "status": "Present",
+    "totalMarks": 50,
+    "obtainedMarks": 47,
+    "remarks": "Outstanding",
+    "comment": "Perfect score on non-conservative forces questions.",
+    "createdAt": "2026-07-04T10:00:00.000Z"
+  },
+  {
+    "eid": "E_101_5",
+    "studentSid": "9909899",
+    "date": "2026-07-14",
+    "subjectAndTopic": "Math - Differential Equations",
+    "status": "Present",
+    "totalMarks": 40,
+    "obtainedMarks": 35,
+    "remarks": "Very Good",
+    "comment": "Solved linear differential equation problems.",
+    "createdAt": "2026-07-14T10:00:00.000Z"
+  }
+]

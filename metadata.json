@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: TutorTrack",
+  "description": "Efficiently log student activities, track progress, and manage lesson history in one central dashboard for private tutors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

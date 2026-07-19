@@ -1,0 +1,26 @@
+[
+  {
+    "pid": "P_1",
+    "studentSid": "9909899",
+    "amount": 5000,
+    "date": "2026-07-05",
+    "paymentMonth": "2026-07",
+    "comment": "Received via bKash. Full tuition fee for July."
+  },
+  {
+    "pid": "P_3",
+    "studentSid": "9909899",
+    "amount": 5000,
+    "date": "2026-06-02",
+    "paymentMonth": "2026-06",
+    "comment": "Received via Bkash."
+  },
+  {
+    "pid": "P_4",
+    "studentSid": "9909899",
+    "amount": 5000,
+    "date": "2026-05-02",
+    "paymentMonth": "2026-05",
+    "comment": "Received cash."
+  }
+]
